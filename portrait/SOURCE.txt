@@ -1,0 +1,7 @@
+Persona: Andrey Kolmogorov
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 1472998
+SHA-256: 3df33b679d733dba83715afdd9da87e888bd3dfd67065561df184201289ac595
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
